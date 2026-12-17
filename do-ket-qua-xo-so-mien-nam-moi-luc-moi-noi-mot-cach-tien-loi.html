@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="vi" class="dark scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dò kết quả Xổ Số Miền Nam mọi lúc mọi nơi một cách tiện lợi | xsktmnxosodaiphat</title>
+    <link rel="icon" type="image/jpeg" href="https://cdn.upanhlaylink.com/i/QHU01RKI.jpg">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#f0f5ff',
+                            500: '#6366f1',
+                            600: '#4f46e5',
+                            700: '#4338ca',
+                            900: '#1e1b4b',
+                        },
+                        gold: {
+                            400: '#fbbf24',
+                            500: '#f59e0b',
+                            600: '#d97706',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                    animation: {
+                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'glow': 'glow 2s ease-in-out infinite alternate',
+                    },
+                    keyframes: {
+                        glow: {
+                            '0%': { boxShadow: '0 0 15px rgba(99, 102, 241, 0.3)' },
+                            '100%': { boxShadow: '0 0 30px rgba(99, 102, 241, 0.8)' }
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #020617;
+            color: #f8fafc;
+        }
+        .glass-panel {
+            background: rgba(15, 23, 42, 0.75);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(51, 65, 85, 0.6);
+        }
+        .glass-card {
+            background: rgba(30, 41, 59, 0.5);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(51, 65, 85, 0.5);
+        }
+        .glass-card:hover {
+            border-color: rgba(99, 102, 241, 0.5);
+        }
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #fef08a 0%, #f59e0b 50%, #d97706 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #020617;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #1e293b;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #334155;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col justify-between selection:bg-indigo-500 selection:text-white">
+
+    <!-- Toast Notification Container -->
+    <div id="toast-container" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+    <!-- Header / Navbar -->
+    <header class="sticky top-0 z-40 w-full glass-panel border-b border-slate-800/80 transition-all duration-300">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+
+                <!-- Logo & Brand -->
+                <a href="https://xsktmnxosodaiphat.github.io/" class="flex items-center gap-3.5 group">
+                    <div class="relative">
+                        <img src="https://cdn.upanhlaylink.com/i/QHU01RKI.jpg"
+                             alt="avatar-xsktmnxosodaiphat.jpg"
+                             class="w-11 h-11 rounded-full object-cover border-2 border-indigo-500/80 group-hover:scale-105 transition-transform duration-300 shadow-lg shadow-indigo-500/20">
+                        <span class="absolute bottom-0 right-0 w-3 h-3 bg-emerald-500 border-2 border-slate-950 rounded-full"></span>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="text-lg font-bold tracking-tight text-white group-hover:text-indigo-400 transition-colors">xsktmnxosodaiphat</span>
+                        <span class="text-xs text-slate-400 flex items-center gap-1">
+                            <i class="fa-solid fa-circle-check text-indigo-400 text-[10px]"></i> Blog Cá Nhân &amp; Chia Sẻ XSMN
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden md:flex items-center gap-1 bg-slate-900/60 p-1.5 rounded-full border border-slate-800">
+                    <a href="https://xsktmnxosodaiphat.github.io/" class="px-4 py-2 text-sm font-medium text-white bg-indigo-600/90 rounded-full shadow-sm shadow-indigo-500/30">Trang chủ</a>
+                    <a href="#noi-dung-bai-viet" class="px-4 py-2 text-sm font-medium text-slate-300 hover:text-white transition">Nội dung chính</a>
+                    <a href="#bai-viet-lien-quan" class="px-4 py-2 text-sm font-medium text-slate-300 hover:text-white transition">Bài viết liên quan</a>
+                </nav>
+
+                <!-- Mobile menu button -->
+                <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg bg-slate-900 border border-slate-800 text-slate-300 hover:text-white focus:outline-none">
+                    <i class="fa-solid fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden border-t border-slate-800 bg-slate-950/95 px-4 pt-3 pb-6 space-y-2">
+            <a href="https://xsktmnxosodaiphat.github.io/" class="block px-3 py-2 rounded-lg text-base font-medium text-white bg-indigo-600/30 border border-indigo-500/30">Trang chủ</a>
+            <a href="#noi-dung-bai-viet" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-300 hover:bg-slate-900">Nội dung chính</a>
+            <a href="#bai-viet-lien-quan" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-300 hover:bg-slate-900">Bài viết liên quan</a>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="flex-grow max-w-6xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-12" id="trang-chu">
+
+        <!-- Hero Banner Section -->
+        <section class="relative rounded-3xl overflow-hidden glass-panel border border-slate-800/80 shadow-2xl">
+            <!-- Background Banner Image -->
+            <div class="relative aspect-video max-h-[400px] w-full overflow-hidden">
+                <img src="https://cdn.upanhlaylink.com/i/XlE09GhS.jpg"
+                     alt="banner-xsktmnxosodaiphat-1280-720.jpg"
+                     class="w-full h-full object-cover object-center transform hover:scale-105 transition-transform duration-1000">
+                <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/60 to-transparent"></div>
+                <div class="absolute inset-0 bg-indigo-950/20 mix-blend-overlay"></div>
+            </div>
+
+            <!-- Article Header Overlapping -->
+            <div class="relative px-6 pb-8 pt-0 sm:px-10 flex flex-col md:flex-row items-center md:items-end gap-6 -mt-20 sm:-mt-24">
+
+                <!-- Avatar -->
+                <div class="relative group flex-shrink-0">
+                    <div class="absolute -inset-1 bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 rounded-full blur opacity-75 group-hover:opacity-100 transition duration-500 animate-pulse-slow"></div>
+                    <img src="https://cdn.upanhlaylink.com/i/QHU01RKI.jpg"
+                         alt="avatar-xsktmnxosodaiphat.jpg"
+                         class="relative w-28 h-28 sm:w-36 sm:h-36 rounded-full object-cover border-4 border-slate-950 shadow-2xl">
+                    <span class="absolute bottom-2 right-2 w-6 h-6 bg-emerald-500 border-4 border-slate-950 rounded-full flex items-center justify-center text-[10px] text-white font-bold" title="Đã xác thực">
+                        <i class="fa-solid fa-check"></i>
+                    </span>
+                </div>
+
+                <!-- Text Info -->
+                <div class="flex-1 text-center md:text-left space-y-2.5">
+                    <div class="flex flex-wrap items-center justify-center md:justify-start gap-2">
+                        <span class="px-3 py-1 rounded-full text-xs font-semibold bg-indigo-500/10 text-indigo-400 border border-indigo-500/20 backdrop-blur-md">
+                            <i class="fa-solid fa-newspaper mr-1"></i> Tin Tức &amp; Hướng Dẫn XSMN
+                        </span>
+                        <span class="px-3 py-1 rounded-full text-xs font-semibold bg-amber-500/10 text-amber-400 border border-amber-500/20 backdrop-blur-md">
+                            <i class="fa-solid fa-clock mr-1"></i> Trực tiếp 16h10 - 16h35 hàng ngày
+                        </span>
+                    </div>
+
+                    <h1 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-white leading-tight">
+                        Dò kết quả Xổ Số Miền Nam mọi lúc mọi nơi một cách tiện lợi
+                    </h1>
+
+                    <p class="text-slate-300 text-xs sm:text-sm max-w-2xl font-normal flex flex-wrap items-center justify-center md:justify-start gap-3">
+                        <span><i class="fa-regular fa-user text-indigo-400 mr-1"></i> xsktmnxosodaiphat</span>
+                        <span>•</span>
+                        <span><i class="fa-regular fa-calendar text-indigo-400 mr-1"></i> Cập nhật: 17/12/2026</span>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Main Article Layout -->
+        <section id="noi-dung-bai-viet" class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+            <!-- Main Article Card (8 Cols) -->
+            <article class="lg:col-span-8 glass-panel rounded-3xl p-6 sm:p-10 border border-slate-800/80 space-y-8 relative overflow-hidden">
+                <div class="absolute top-0 right-0 w-72 h-72 bg-indigo-600/10 rounded-full blur-3xl pointer-events-none"></div>
+
+                <!-- Intro Paragraphs -->
+                <div class="space-y-4 text-slate-200 text-base sm:text-[17px] leading-relaxed font-normal">
+                    <p class="first-letter:text-5xl first-letter:font-extrabold first-letter:text-indigo-400 first-letter:mr-3 first-letter:float-left first-letter:leading-none">
+                        Chào bà con thân mến, từ lâu tấm vé số kiến thiết đã trở thành một nét văn hóa quen thuộc và đầy thú vị trong đời sống tinh thần của người dân phương Nam. Hình ảnh những tờ vé số rực rỡ sắc màu không chỉ mang theo niềm hy vọng về một niềm vui bất ngờ mà còn chứa đựng giá trị nhân văn sâu sắc thông qua tinh thần ích nước lợi nhà.
+                    </p>
+                    <p>
+                        Trong thời đại công nghệ số phát triển như hiện nay, việc theo dõi và kiểm tra các con số đã trở nên vô cùng thuận tiện. Bà con không còn phải thấp thỏm chờ đợi bên chiếc radio hay chạy ra các đại lý vé số để xem bảng kết quả viết tay như trước.
+                    </p>
+                    <p>
+                        Giờ đây, chỉ với một chiếc điện thoại di động có kết nối mạng, bà con hoàn toàn có thể chủ động thời gian để tra cứu thông tin <a href="https://xosodaiphat.com/xsmn-xo-so-mien-nam.html" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 font-semibold underline decoration-indigo-500/40 underline-offset-4 transition-colors">xo so mien Nam Đại Phát</a> mọi lúc mọi nơi.
+                    </p>
+                </div>
+
+                <!-- Section 1: Khung giờ quay thưởng -->
+                <div id="khung-gio-quay" class="space-y-4 pt-4 border-t border-slate-800/80">
+                    <h2 class="text-xl sm:text-2xl font-bold text-white flex items-center gap-3">
+                        <span class="w-9 h-9 rounded-xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-amber-400 text-base flex-shrink-0">
+                            <i class="fa-solid fa-clock"></i>
+                        </span>
+                        <span>Khung giờ quay thưởng trực tiếp Xổ số Miền Nam hàng ngày</span>
+                    </h2>
+
+                    <!-- Image 1 -->
+                    <figure class="my-5 rounded-2xl overflow-hidden border border-slate-700/70 bg-slate-900/60 shadow-lg">
+                        <img src="https://cdn.upanhlaylink.com/i/TCQzBfFB.png"
+                             alt="Khung giờ quay thưởng trực tiếp Xổ số Miền Nam hàng ngày"
+                             class="w-full h-auto object-cover hover:scale-[1.02] transition-transform duration-500">
+                        <figcaption class="px-4 py-2.5 text-center text-xs text-slate-400 italic bg-slate-950/60 border-t border-slate-800/80">
+                            Nguồn: Vesophattai
+                        </figcaption>
+                    </figure>
+
+                    <div class="space-y-4 text-slate-200 text-base sm:text-[17px] leading-relaxed">
+                        <p>
+                            Để không bỏ lỡ những giây phút hồi hộp khi các vòng quay bắt đầu lăn, bà con cần nắm rõ thời gian mở thưởng. Khác với các khu vực khác, xổ số miền Nam có khung giờ cố định và rất sớm trong ngày để bà con kịp theo dõi trước bữa cơm chiều.
+                        </p>
+                        <div class="p-5 rounded-2xl bg-slate-900/80 border-l-4 border-amber-400 shadow-inner">
+                            <p class="text-slate-200 font-medium">
+                                Cụ thể, thời gian diễn ra buổi quay thưởng trực tiếp của các đài khu vực phía Nam sẽ bắt đầu từ <span class="px-2 py-0.5 rounded-md bg-amber-500/15 border border-amber-500/30 text-amber-300 font-semibold">16h10</span> và kết thúc vào khoảng <span class="px-2 py-0.5 rounded-md bg-amber-500/15 border border-amber-500/30 text-amber-300 font-semibold">16h35</span> hàng ngày. Đây là khoảng thời gian mà các lồng cầu tại các công ty xổ số kiến thiết đồng loạt làm việc để tìm ra những dãy số trúng thưởng trong ngày.
+                            </p>
+                        </div>
+                        <p>
+                            Việc ghi nhớ khung giờ này giúp bà con chủ động sắp xếp công việc và có mặt trước màn hình điện thoại để theo dõi từng giải thưởng được công bố một cách sống động nhất.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Section 2: Lịch mở thưởng chi tiết -->
+                <div id="lich-mo-thuong" class="space-y-4 pt-4 border-t border-slate-800/80">
+                    <h2 class="text-xl sm:text-2xl font-bold text-white flex items-center gap-3">
+                        <span class="w-9 h-9 rounded-xl bg-indigo-500/10 border border-indigo-500/20 flex items-center justify-center text-indigo-400 text-base flex-shrink-0">
+                            <i class="fa-solid fa-calendar-week"></i>
+                        </span>
+                        <span>Lịch mở thưởng chi tiết các đài Miền Nam trong tuần</span>
+                    </h2>
+
+                    <p class="text-slate-200 text-base sm:text-[17px] leading-relaxed">
+                        Mỗi ngày trong tuần sẽ có các tỉnh thành khác nhau thực hiện quay số mở thưởng. Bà con cần lưu ý lịch trình sau đây để dò đúng đài mình đã mua vé:
+                    </p>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 pt-2">
+                        <div class="p-4 rounded-xl bg-slate-900/70 border border-slate-800 hover:border-indigo-500/40 transition">
+                            <span class="inline-block text-xs font-bold uppercase tracking-wider text-indigo-400 mb-1">Thứ Hai</span>
+                            <p class="text-sm text-slate-200">Bà con đón xem kết quả của các đài <strong class="text-white">TP.HCM, Đồng Tháp và Cà Mau</strong>.</p>
+                        </div>
+                        <div class="p-4 rounded-xl bg-slate-900/70 border border-slate-800 hover:border-indigo-500/40 transition">
+                            <span class="inline-block text-xs font-bold uppercase tracking-wider text-indigo-400 mb-1">Thứ Ba</span>
+                            <p class="text-sm text-slate-200">Là ngày mở thưởng của các đài <strong class="text-white">Bến Tre, Vũng Tàu và Bạc Liêu</strong>.</p>
+                        </div>
+                        <div class="p-4 rounded-xl bg-slate-900/70 border border-slate-800 hover:border-indigo-500/40 transition">
+                            <span class="inline-block text-xs font-bold uppercase tracking-wider text-indigo-400 mb-1">Thứ Tư</span>
+                            <p class="text-sm text-slate-200">Sẽ bao gồm sự góp mặt của các đài <strong class="text-white">Đồng Nai, Cần Thơ và Sóc Trăng</strong>.</p>
+                        </div>
+                        <div class="p-4 rounded-xl bg-slate-900/70 border border-slate-800 hover:border-indigo-500/40 transition">
+                            <span class="inline-block text-xs font-bold uppercase tracking-wider text-indigo-400 mb-1">Thứ Năm</span>
+                            <p class="text-sm text-slate-200">Diễn ra buổi quay số của các đài <strong class="text-white">Tây Ninh, An Giang và Bình Thuận</strong>.</p>
+                        </div>
+                        <div class="p-4 rounded-xl bg-slate-900/70 border border-slate-800 hover:border-indigo-500/40 transition">
+                            <span class="inline-block text-xs font-bold uppercase tracking-wider text-indigo-400 mb-1">Thứ Sáu</span>
+                            <p class="text-sm text-slate-200">Bà con hãy theo dõi các đài <strong class="text-white">Vĩnh Long, Bình Dương và Trà Vinh</strong>.</p>
+                        </div>
+                        <div class="p-4 rounded-xl bg-slate-900/70 border border-slate-800 hover:border-indigo-500/40 transition">
+                            <span class="inline-block text-xs font-bold uppercase tracking-wider text-amber-400 mb-1">Thứ Bảy (4 đài)</span>
+                            <p class="text-sm text-slate-200">Có lịch mở thưởng của đài <strong class="text-white">TP.HCM, Long An, Hậu Giang và Bình Phước</strong>.</p>
+                        </div>
+                        <div class="p-4 rounded-xl bg-slate-900/70 border border-slate-800 hover:border-indigo-500/40 transition sm:col-span-2">
+                            <span class="inline-block text-xs font-bold uppercase tracking-wider text-emerald-400 mb-1">Chủ Nhật</span>
+                            <p class="text-sm text-slate-200">Là ngày cuối tuần với sự tham gia của các đài <strong class="text-white">Tiền Giang, Kiên Giang và Đà Lạt</strong>.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Section 3: Cơ cấu giải thưởng -->
+                <div id="co-cau-giai-thuong" class="space-y-4 pt-4 border-t border-slate-800/80">
+                    <h2 class="text-xl sm:text-2xl font-bold text-white flex items-center gap-3">
+                        <span class="w-9 h-9 rounded-xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-400 text-base flex-shrink-0">
+                            <i class="fa-solid fa-trophy"></i>
+                        </span>
+                        <span>Cơ cấu giải thưởng hấp dẫn của Xổ số Miền Nam</span>
+                    </h2>
+
+                    <p class="text-slate-200 text-base sm:text-[17px] leading-relaxed">
+                        Khi cầm trên tay tấm vé có mệnh giá <strong class="text-white">10.000 VNĐ</strong>, bà con có cơ hội nhận được rất nhiều hạng giải thưởng khác nhau. Xổ số miền Nam thực hiện quay thưởng tổng cộng <strong class="text-white">18 lần</strong> cho mỗi đài để xác định các giải từ thấp đến cao.
+                    </p>
+                    <p class="text-slate-300 text-sm">
+                        Dưới đây là thông tin chi tiết về các giải thưởng mà bà con có thể nhận được:
+                    </p>
+
+                    <div class="overflow-x-auto rounded-2xl border border-slate-800">
+                        <table class="w-full text-left border-collapse text-sm">
+                            <thead>
+                                <tr class="bg-slate-900/90 text-slate-300 border-b border-slate-800">
+                                    <th class="py-3 px-4 font-semibold">#</th>
+                                    <th class="py-3 px-4 font-semibold">Hạng giải</th>
+                                    <th class="py-3 px-4 font-semibold">Chi tiết số lượng &amp; giá trị thưởng</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-slate-800/70 bg-slate-950/40 text-slate-200">
+                                <tr class="bg-amber-500/10 hover:bg-amber-500/15 transition">
+                                    <td class="py-3 px-4 font-bold text-amber-400">1</td>
+                                    <td class="py-3 px-4 font-bold text-amber-300 whitespace-nowrap">Giải Đặc biệt</td>
+                                    <td class="py-3 px-4">Gồm 1 giải có trị giá lên đến <strong class="text-amber-300">2.000.000.000 VNĐ</strong> dành cho vé trúng đúng 6 chữ số.</td>
+                                </tr>
+                                <tr class="hover:bg-slate-900/50 transition">
+                                    <td class="py-3 px-4 text-slate-400">2</td>
+                                    <td class="py-3 px-4 font-semibold text-white whitespace-nowrap">Giải Nhất</td>
+                                    <td class="py-3 px-4">Gồm 10 giải với mức thưởng 30 triệu đồng cho mỗi giải.</td>
+                                </tr>
+                                <tr class="hover:bg-slate-900/50 transition">
+                                    <td class="py-3 px-4 text-slate-400">3</td>
+                                    <td class="py-3 px-4 font-semibold text-white whitespace-nowrap">Giải Nhì</td>
+                                    <td class="py-3 px-4">Gồm 10 giải với mức thưởng 15 triệu đồng cho mỗi giải.</td>
+                                </tr>
+                                <tr class="hover:bg-slate-900/50 transition">
+                                    <td class="py-3 px-4 text-slate-400">4</td>
+                                    <td class="py-3 px-4 font-semibold text-white whitespace-nowrap">Giải Ba</td>
+                                    <td class="py-3 px-4">Gồm 20 giải với mức thưởng 10 triệu đồng cho mỗi giải.</td>
+                                </tr>
+                                <tr class="hover:bg-slate-900/50 transition">
+                                    <td class="py-3 px-4 text-slate-400">5</td>
+                                    <td class="py-3 px-4 font-semibold text-white whitespace-nowrap">Giải Tư</td>
+                                    <td class="py-3 px-4">Gồm 70 giải với mức thưởng 3 triệu đồng cho mỗi giải.</td>
+                                </tr>
+                                <tr class="hover:bg-slate-900/50 transition">
+                                    <td class="py-3 px-4 text-slate-400">6</td>
+                                    <td class="py-3 px-4 font-semibold text-white whitespace-nowrap">Giải Năm</td>
+                                    <td class="py-3 px-4">Gồm 100 giải với mức thưởng 1 triệu đồng cho mỗi giải.</td>
+                                </tr>
+                                <tr class="hover:bg-slate-900/50 transition">
+                                    <td class="py-3 px-4 text-slate-400">7</td>
+                                    <td class="py-3 px-4 font-semibold text-white whitespace-nowrap">Giải Sáu</td>
+                                    <td class="py-3 px-4">Gồm 300 giải với mức thưởng 400.000 đồng cho mỗi giải.</td>
+                                </tr>
+                                <tr class="hover:bg-slate-900/50 transition">
+                                    <td class="py-3 px-4 text-slate-400">8</td>
+                                    <td class="py-3 px-4 font-semibold text-white whitespace-nowrap">Giải Bảy</td>
+                                    <td class="py-3 px-4">Gồm 1.000 giải với mức thưởng 200.000 đồng cho mỗi giải.</td>
+                                </tr>
+                                <tr class="hover:bg-slate-900/50 transition">
+                                    <td class="py-3 px-4 text-slate-400">9</td>
+                                    <td class="py-3 px-4 font-semibold text-white whitespace-nowrap">Giải Tám</td>
+                                    <td class="py-3 px-4">Gồm 10.000 giải với mức thưởng 100.000 đồng cho mỗi giải.</td>
+                                </tr>
+                                <tr class="hover:bg-slate-900/50 transition">
+                                    <td class="py-3 px-4 text-slate-400">10</td>
+                                    <td class="py-3 px-4 font-semibold text-indigo-300 whitespace-nowrap">Giải Phụ Đặc biệt</td>
+                                    <td class="py-3 px-4">Gồm 9 giải dành cho những vé chỉ sai 1 chữ số ở hàng trăm ngàn so với giải Đặc biệt với giá trị 50 triệu đồng mỗi giải.</td>
+                                </tr>
+                                <tr class="hover:bg-slate-900/50 transition">
+                                    <td class="py-3 px-4 text-slate-400">11</td>
+                                    <td class="py-3 px-4 font-semibold text-indigo-300 whitespace-nowrap">Giải Khuyến khích</td>
+                                    <td class="py-3 px-4">Gồm 45 giải dành cho những vé trúng số ở hàng trăm ngàn và chỉ sai 1 chữ số ở bất cứ hàng nào còn lại trong 5 chữ số cuối của giải Đặc biệt với giá trị 6 triệu đồng mỗi giải.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Section 4: Trải nghiệm dò số hiện đại -->
+                <div id="trai-nghiem-do-so" class="space-y-4 pt-4 border-t border-slate-800/80">
+                    <h2 class="text-xl sm:text-2xl font-bold text-white flex items-center gap-3">
+                        <span class="w-9 h-9 rounded-xl bg-purple-500/10 border border-purple-500/20 flex items-center justify-center text-purple-400 text-base flex-shrink-0">
+                            <i class="fa-solid fa-mobile-screen-button"></i>
+                        </span>
+                        <span>Trải nghiệm dò số hiện đại trên không gian số</span>
+                    </h2>
+
+                    <!-- Image 2 -->
+                    <figure class="my-5 rounded-2xl overflow-hidden border border-slate-700/70 bg-slate-900/60 shadow-lg">
+                        <img src="https://cdn.upanhlaylink.com/i/4iYcAJZs.png"
+                             alt="Trải nghiệm dò số hiện đại trên không gian số"
+                             class="w-full h-auto object-cover hover:scale-[1.02] transition-transform duration-500">
+                        <figcaption class="px-4 py-2.5 text-center text-xs text-slate-400 italic bg-slate-950/60 border-t border-slate-800/80">
+                            Xổ số miền Nam ngày 17/12/2026 - Nguồn ảnh: Xổ số Đại Phát
+                        </figcaption>
+                    </figure>
+
+                    <div class="space-y-4 text-slate-200 text-base sm:text-[17px] leading-relaxed">
+                        <p>
+                            Với sự ra đời của các nền tảng trực tuyến, bà con giờ đây có thể tận hưởng cảm giác dò số vô cùng mượt mà và hiện đại. Thay vì phải căng mắt nhìn những bảng kết quả mờ nhòe, bà con chỉ cần thực hiện vài thao tác chạm và lướt nhẹ nhàng trên màn hình điện thoại.
+                        </p>
+                        <p>
+                            Giao diện tra cứu được thiết kế tối giản, phông chữ to rõ ràng giúp bà con dễ nhìn và không gây mỏi mắt dù theo dõi trong thời gian dài. Mọi thông tin về kết quả đều được cập nhật nhanh chóng, chuẩn xác và tiện lợi tại trang web <strong class="text-white">Xổ số Đại Phát</strong> để bà con có thể nắm bắt thông tin ngay khi lồng cầu vừa dừng lại.
+                        </p>
+                        <p>
+                            Việc xem kết quả trực tuyến còn giúp bà con dễ dàng kiểm tra lại lịch sử kết quả nhiều kỳ trước đó nếu chẳng may để quên vé số trong túi áo mà chưa kịp dò.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Section 5: Danh sách trụ sở -->
+                <div id="danh-sach-tru-so" class="space-y-4 pt-4 border-t border-slate-800/80">
+                    <h2 class="text-xl sm:text-2xl font-bold text-white flex items-center gap-3">
+                        <span class="w-9 h-9 rounded-xl bg-sky-500/10 border border-sky-500/20 flex items-center justify-center text-sky-400 text-base flex-shrink-0">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </span>
+                        <span>Danh sách trụ sở các Công ty Xổ số kiến thiết khu vực Miền Nam</span>
+                    </h2>
+
+                    <p class="text-slate-200 text-base sm:text-[17px] leading-relaxed">
+                        Trong trường hợp bà con trúng các giải thưởng lớn, việc nắm rõ địa chỉ các công ty xổ số là điều vô cùng cần thiết để làm thủ tục nhận thưởng. Bà con có thể tìm đến trụ sở của các đài theo danh sách dưới đây:
+                    </p>
+
+                    <ol class="grid grid-cols-1 md:grid-cols-2 gap-3 text-sm text-slate-300">
+                        <li class="p-3.5 rounded-xl bg-slate-900/60 border border-slate-800/80"><strong class="text-white">1. TP. Hồ Chí Minh:</strong> 77 Trần Nhân Tôn, Phường An Đông, TP. Hồ Chí Minh.</li>
+                        <li class="p-3.5 rounded-xl bg-slate-900/60 border border-slate-800/80"><strong class="text-white">2. Đồng Tháp:</strong> Số 01 Nguyễn Huệ, Phường Cao Lãnh, Tỉnh Đồng Tháp.</li>
+                        <li class="p-3.5 rounded-xl bg-slate-900/60 border border-slate-800/80"><strong class="text-white">3. Cà Mau:</strong> 09 Đường Phan Ngọc Hiển, Phường An Xuyên, Tỉnh Cà Mau.</li>
+                        <li class="p-3.5 rounded-xl bg-slate-900/60 border border-slate-800/80"><strong class="text-white">4. Bến Tre:</strong> Số 303A4, Đoàn Hoàng Minh, phường Phú Tân, tỉnh Vĩnh Long.</li>
+                        <li class="p-3.5 rounded-xl bg-slate-900/60 border border-slate-800/80"><strong class="text-white">5. Bà Rịa - Vũng Tàu:</strong> 31 Đường 3 Tháng 2, Phường Tam Thắng, TP. Hồ Chí Minh.</li>
+                        <li class="p-3.5 rounded-xl bg-slate-900/60 border border-slate-800/80"><strong class="text-white">6. Bạc Liêu:</strong> 07 Hai Bà Trưng, Phường Bạc Liêu, Tỉnh Cà Mau.</li>
+                        <li class="p-3.5 rounded-xl bg-slate-900/60 border border-slate-800/80"><strong class="text-white">7. Đồng Nai:</strong> 1894 Nguyễn Ái Quốc, Khu Phố 4, Phường Trấn Biên, Tỉnh Đồng Nai.</li>
+                        <li class="p-3.5 rounded-xl bg-slate-900/60 border border-slate-800/80"><strong class="text-white">8. Cần Thơ:</strong> Số 29, đường Cách Mạng Tháng Tám, phường Ninh Kiều, TP. Cần Thơ.</li>
+                        <li class="p-3.5 rounded-xl bg-slate-900/60 border border-slate-800/80"><strong class="text-white">9. Sóc Trăng:</strong> Số 16, Đường Trần Hưng Đạo, Phường Phú Lợi, TP. Cần Thơ.</li>
+                        <li class="p-3.5 rounded-xl bg-slate-900/60 border border-slate-800/80"><strong class="text-white">10. Tây Ninh:</strong> 315A Trần Hưng Đạo, Khu phố 1, Phường Tân Ninh, Tỉnh Tây Ninh.</li>
+                        <li class="p-3.5 rounded-xl bg-slate-900/60 border border-slate-800/80"><strong class="text-white">11. An Giang:</strong> 64C Nguyễn Thái Học, phường Long Xuyên, An Giang.</li>
+                        <li class="p-3.5 rounded-xl bg-slate-900/60 border border-slate-800/80"><strong class="text-white">12. Bình Thuận:</strong> 343 Võ Văn Kiệt, Phường Phú Thủy, Tỉnh Lâm Đồng.</li>
+                        <li class="p-3.5 rounded-xl bg-slate-900/60 border border-slate-800/80"><strong class="text-white">13. Vĩnh Long:</strong> 51E Nguyễn Trung Trực, phường Tân Hạnh, Tỉnh Vĩnh Long.</li>
+                        <li class="p-3.5 rounded-xl bg-slate-900/60 border border-slate-800/80"><strong class="text-white">14. Bình Dương:</strong> 01 Huỳnh Văn Nghệ, Phường Phú Lợi, TP. Hồ Chí Minh.</li>
+                        <li class="p-3.5 rounded-xl bg-slate-900/60 border border-slate-800/80"><strong class="text-white">15. Trà Vinh:</strong> Số 54A Phạm Ngũ Lão, Phường Trà Vinh, Tỉnh Vĩnh Long.</li>
+                        <li class="p-3.5 rounded-xl bg-slate-900/60 border border-slate-800/80"><strong class="text-white">16. Long An:</strong> Số 120, Tuyến tránh Quốc lộ 1, phường Long An, tỉnh Tây Ninh.</li>
+                        <li class="p-3.5 rounded-xl bg-slate-900/60 border border-slate-800/80"><strong class="text-white">17. Hậu Giang:</strong> Số 151, đường 3 tháng 2, phường Vị Tân, TP. Cần Thơ.</li>
+                        <li class="p-3.5 rounded-xl bg-slate-900/60 border border-slate-800/80"><strong class="text-white">18. Bình Phước:</strong> 725 Quốc lộ 14, phường Bình Phước, tỉnh Đồng Nai.</li>
+                        <li class="p-3.5 rounded-xl bg-slate-900/60 border border-slate-800/80"><strong class="text-white">19. Tiền Giang:</strong> S5 Thủ Khoa Huân, Phường Mỹ Tho, Tỉnh Đồng Tháp.</li>
+                        <li class="p-3.5 rounded-xl bg-slate-900/60 border border-slate-800/80"><strong class="text-white">20. Kiên Giang:</strong> Số 94 Đường 3 Tháng 2, Phường Rạch Giá, tỉnh An Giang.</li>
+                        <li class="p-3.5 rounded-xl bg-slate-900/60 border border-slate-800/80 md:col-span-2"><strong class="text-white">21. Lâm Đồng (Đà Lạt):</strong> Số 4 - 6 Hồ Tùng Mậu, Phường Xuân Hương - Đà Lạt, Tỉnh Lâm Đồng.</li>
+                    </ol>
+                </div>
+
+                <!-- Section 6: Ý nghĩa nhân văn -->
+                <div id="y-nghia-nhan-van" class="space-y-4 pt-4 border-t border-slate-800/80">
+                    <h2 class="text-xl sm:text-2xl font-bold text-white flex items-center gap-3">
+                        <span class="w-9 h-9 rounded-xl bg-pink-500/10 border border-pink-500/20 flex items-center justify-center text-pink-400 text-base flex-shrink-0">
+                            <i class="fa-solid fa-heart"></i>
+                        </span>
+                        <span>Ý nghĩa nhân văn của Xổ số kiến thiết</span>
+                    </h2>
+
+                    <div class="space-y-4 text-slate-200 text-base sm:text-[17px] leading-relaxed">
+                        <p>
+                            Mỗi tấm vé số bà con mua không chỉ là một cơ hội cho bản thân mà còn là một viên gạch góp phần xây dựng các công trình công cộng như trường học, bệnh viện, cầu đường tại địa phương. Đây chính là ý nghĩa cốt lõi của hoạt động xổ số kiến thiết, giúp nâng cao chất lượng cuộc sống cho cộng đồng.
+                        </p>
+                        <p>
+                            Hy vọng rằng với những chia sẻ trên, bà con sẽ có một trải nghiệm tra cứu kết quả thật thú vị và thuận tiện. Để luôn cập nhật những thông tin mới nhất và tra cứu dễ dàng, bà con đừng quên ghé thăm <strong class="text-white">Xổ số Đại Phát</strong> mỗi ngày nhé.
+                        </p>
+                        <p class="font-medium text-indigo-300">
+                            Chúc bà con luôn tìm thấy niềm vui trong mỗi tấm vé số trên tay.
+                        </p>
+                    </div>
+
+                    <!-- Hashtags -->
+                    <div class="flex flex-wrap gap-2 pt-3">
+                        <span class="px-3 py-1 rounded-full bg-slate-900 border border-slate-700 text-xs font-medium text-indigo-300">#XoSoMienNam</span>
+                        <span class="px-3 py-1 rounded-full bg-slate-900 border border-slate-700 text-xs font-medium text-indigo-300">#XSMN</span>
+                        <span class="px-3 py-1 rounded-full bg-slate-900 border border-slate-700 text-xs font-medium text-indigo-300">#KetQuaXoSoMienNam</span>
+                        <span class="px-3 py-1 rounded-full bg-slate-900 border border-slate-700 text-xs font-medium text-indigo-300">#XoSoKienThiet</span>
+                        <span class="px-3 py-1 rounded-full bg-slate-900 border border-slate-700 text-xs font-medium text-indigo-300">#XoSoDaiPhat</span>
+                    </div>
+                </div>
+
+                <!-- Interactive Author Signature -->
+                <div class="pt-6 border-t border-slate-800/80 flex items-center justify-between flex-wrap gap-4">
+                    <div class="flex items-center gap-3">
+                        <img src="https://cdn.upanhlaylink.com/i/QHU01RKI.jpg" alt="avatar-xsktmnxosodaiphat.jpg" class="w-10 h-10 rounded-full border border-indigo-500/50 object-cover">
+                        <div>
+                            <span class="block text-sm font-bold text-white">xsktmnxosodaiphat</span>
+                            <span class="block text-xs text-slate-400">Tác giả &amp; Chia sẻ kinh nghiệm XSMN</span>
+                        </div>
+                    </div>
+                    <button id="like-btn" class="flex items-center gap-2 px-4 py-2 rounded-xl bg-slate-900 border border-slate-800 text-slate-300 hover:text-pink-400 hover:border-pink-500/30 transition text-sm">
+                        <i class="fa-regular fa-heart text-pink-500"></i>
+                        <span id="like-count">128</span> Thích
+                    </button>
+                </div>
+            </article>
+
+            <!-- Sidebar (4 Cols) -->
+            <aside class="lg:col-span-4 space-y-6 lg:sticky lg:top-24">
+
+                <!-- Live Status & Countdown Card -->
+                <div class="glass-panel rounded-3xl p-6 border border-slate-800/80 relative overflow-hidden space-y-6">
+                    <div class="flex items-center justify-between">
+                        <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">
+                            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+                            TRỰC TIẾP XSMN
+                        </span>
+                        <span class="text-xs text-slate-400">Hàng ngày</span>
+                    </div>
+
+                    <div>
+                        <h3 class="text-xl font-bold text-white mb-1">Khung Giờ Quay Thưởng</h3>
+                        <p class="text-xs text-slate-400">Các Đài Mở Thưởng Miền Nam</p>
+                    </div>
+
+                    <!-- Highlighted Time Box -->
+                    <div class="p-4 rounded-2xl bg-gradient-to-br from-indigo-950/60 to-slate-900 border border-indigo-500/30 text-center space-y-1">
+                        <span class="text-xs uppercase tracking-wider text-indigo-300 font-semibold">Giờ quay cố định</span>
+                        <div class="text-3xl font-black text-amber-400 tracking-tight gold-gradient-text">
+                            16:10 - 16:35
+                        </div>
+                        <p class="text-[11px] text-slate-400">Từ giải tám đến giải đặc biệt mỗi chiều</p>
+                    </div>
+
+                    <!-- Dynamic Countdown Clock to Daily 16:10 -->
+                    <div class="space-y-2">
+                        <div class="flex items-center justify-between text-xs text-slate-400">
+                            <span>Đếm ngược đến khung giờ 16h10:</span>
+                        </div>
+                        <div class="grid grid-cols-4 gap-2 text-center" id="countdown-timer">
+                            <div class="bg-slate-900 p-2 rounded-xl border border-slate-800">
+                                <span class="block text-lg font-bold text-white" id="cd-days">00</span>
+                                <span class="text-[10px] text-slate-500">Ngày</span>
+                            </div>
+                            <div class="bg-slate-900 p-2 rounded-xl border border-slate-800">
+                                <span class="block text-lg font-bold text-white" id="cd-hours">00</span>
+                                <span class="text-[10px] text-slate-500">Giờ</span>
+                            </div>
+                            <div class="bg-slate-900 p-2 rounded-xl border border-slate-800">
+                                <span class="block text-lg font-bold text-white" id="cd-mins">00</span>
+                                <span class="text-[10px] text-slate-500">Phút</span>
+                            </div>
+                            <div class="bg-slate-900 p-2 rounded-xl border border-slate-800">
+                                <span class="block text-lg font-bold text-indigo-400" id="cd-secs">00</span>
+                                <span class="text-[10px] text-slate-500">Giây</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quick Link Button -->
+                    <a href="https://xosodaiphat.com/xsmn-xo-so-mien-nam.html" target="_blank" rel="noopener noreferrer" class="w-full py-3 px-4 rounded-xl font-bold text-xs uppercase tracking-wider text-center text-slate-900 bg-amber-400 hover:bg-amber-300 transition flex items-center justify-center gap-2 shadow-lg shadow-amber-500/20">
+                        <span>Xem Tại Xổ Số Đại Phát</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Table of Contents -->
+                <div class="glass-card rounded-2xl p-5 border border-slate-800/80 space-y-3">
+                    <div class="flex items-center gap-2.5 text-sm font-bold text-white border-b border-slate-800 pb-2.5">
+                        <i class="fa-solid fa-list text-indigo-400"></i>
+                        <span>Mục lục bài viết</span>
+                    </div>
+                    <ul class="space-y-2 text-xs text-slate-300">
+                        <li><a href="#khung-gio-quay" class="hover:text-indigo-400 transition flex items-center gap-2"><i class="fa-solid fa-angle-right text-[10px] text-indigo-500"></i> Khung giờ quay thưởng trực tiếp</a></li>
+                        <li><a href="#lich-mo-thuong" class="hover:text-indigo-400 transition flex items-center gap-2"><i class="fa-solid fa-angle-right text-[10px] text-indigo-500"></i> Lịch mở thưởng chi tiết trong tuần</a></li>
+                        <li><a href="#co-cau-giai-thuong" class="hover:text-indigo-400 transition flex items-center gap-2"><i class="fa-solid fa-angle-right text-[10px] text-indigo-500"></i> Cơ cấu giải thưởng XSMN</a></li>
+                        <li><a href="#trai-nghiem-do-so" class="hover:text-indigo-400 transition flex items-center gap-2"><i class="fa-solid fa-angle-right text-[10px] text-indigo-500"></i> Trải nghiệm dò số hiện đại</a></li>
+                        <li><a href="#danh-sach-tru-so" class="hover:text-indigo-400 transition flex items-center gap-2"><i class="fa-solid fa-angle-right text-[10px] text-indigo-500"></i> Danh sách trụ sở 21 công ty XSKT</a></li>
+                        <li><a href="#y-nghia-nhan-van" class="hover:text-indigo-400 transition flex items-center gap-2"><i class="fa-solid fa-angle-right text-[10px] text-indigo-500"></i> Ý nghĩa nhân văn của XSKT</a></li>
+                    </ul>
+                </div>
+
+            </aside>
+        </section>
+
+        <!-- Feature Articles Section (Bài Viết Liên Quan) -->
+        <section id="bai-viet-lien-quan" class="space-y-6">
+
+            <div class="flex items-center justify-between border-b border-slate-800/80 pb-4">
+                <div>
+                    <h2 class="text-2xl font-bold text-white flex items-center gap-2.5">
+                        <i class="fa-solid fa-newspaper text-indigo-400 text-xl"></i>
+                        <span>Bài Viết Liên Quan</span>
+                    </h2>
+                    <p class="text-xs text-slate-400 mt-1">Tổng hợp kinh nghiệm và hướng dẫn theo dõi xo so mien Nam Đại Phát</p>
+                </div>
+                <a href="https://xsktmnxosodaiphat.pages.dev/" class="text-xs font-semibold text-indigo-400 hover:text-indigo-300 transition flex items-center gap-1">
+                    <span>Xem tất cả</span>
+                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
+                </a>
+            </div>
+
+            <!-- Articles Grid 3 Columns -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+                <!-- Related Article 1 -->
+                <article class="glass-card rounded-2xl overflow-hidden border border-slate-800/80 hover:border-indigo-500/50 transition-all duration-300 flex flex-col group">
+                    <div class="relative aspect-video w-full overflow-hidden bg-slate-900">
+                        <img src="https://cdn.upanhlaylink.com/i/SCAqUi8R.jpg"
+                             alt="blog.jpg"
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-indigo-600/90 text-white text-[11px] font-bold shadow">
+                            Bài viết liên quan
+                        </span>
+                    </div>
+
+                    <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+                        <div class="space-y-2">
+                            <div class="flex items-center gap-2 text-xs text-slate-400">
+                                <span class="text-indigo-400 font-semibold"><i class="fa-regular fa-folder mr-1"></i>Kinh Nghiệm</span>
+                                <span>•</span>
+                                <span>16h10 hàng ngày</span>
+                            </div>
+                            <h3 class="text-lg font-bold text-white group-hover:text-indigo-300 transition-colors line-clamp-2">
+                                Theo Dõi Kết Quả Xổ Số Miền Nam Đại Phát Nhanh Gọn &amp; Rõ Ràng Từng Con Số
+                            </h3>
+                            <p class="text-xs text-slate-300 line-clamp-3 leading-relaxed">
+                                Chia sẻ cách xem kết quả trực tiếp từ giải tám đến giải đặc biệt với bảng số thoáng mắt, chữ to dễ nhìn trên điện thoại và máy tính.
+                            </p>
+                        </div>
+
+                        <div class="pt-3 border-t border-slate-800/80 flex items-center justify-between text-xs">
+                            <span class="text-slate-400 font-medium">Tác giả: <strong class="text-slate-200">xsktmnxosodaiphat</strong></span>
+                            <span class="text-indigo-400 font-semibold group-hover:translate-x-1 transition-transform inline-flex items-center gap-1">
+                                Đọc bài <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                            </span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Related Article 2 -->
+                <article class="glass-card rounded-2xl overflow-hidden border border-slate-800/80 hover:border-indigo-500/50 transition-all duration-300 flex flex-col group">
+                    <div class="relative aspect-video w-full overflow-hidden bg-slate-900">
+                        <img src="https://cdn.upanhlaylink.com/i/SCAqUi8R.jpg"
+                             alt="blog.jpg"
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-indigo-600/90 text-white text-[11px] font-bold shadow">
+                            Bài viết liên quan
+                        </span>
+                    </div>
+
+                    <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+                        <div class="space-y-2">
+                            <div class="flex items-center gap-2 text-xs text-slate-400">
+                                <span class="text-amber-400 font-semibold"><i class="fa-solid fa-list-check mr-1"></i>Hướng Dẫn</span>
+                                <span>•</span>
+                                <span>Thứ 2 - Chủ Nhật</span>
+                            </div>
+                            <h3 class="text-lg font-bold text-white group-hover:text-indigo-300 transition-colors line-clamp-2">
+                                Cách Chọn Tên Tỉnh Thành &amp; Tra Cứu Vé Số Miền Nam Nhanh Trong Vài Giây
+                            </h3>
+                            <p class="text-xs text-slate-300 line-clamp-3 leading-relaxed">
+                                Truy cập website Xổ số Đại Phát, chọn mục xo so mien Nam Đại Phát hoặc đúng tên tỉnh thành trên vé để đối chiếu từng hàng số ngay lập tức.
+                            </p>
+                        </div>
+
+                        <div class="pt-3 border-t border-slate-800/80 flex items-center justify-between text-xs">
+                            <span class="text-slate-400 font-medium">Tác giả: <strong class="text-slate-200">xsktmnxosodaiphat</strong></span>
+                            <span class="text-indigo-400 font-semibold group-hover:translate-x-1 transition-transform inline-flex items-center gap-1">
+                                Đọc bài <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                            </span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Related Article 3 -->
+                <article class="glass-card rounded-2xl overflow-hidden border border-slate-800/80 hover:border-indigo-500/50 transition-all duration-300 flex flex-col group">
+                    <div class="relative aspect-video w-full overflow-hidden bg-slate-900">
+                        <img src="https://cdn.upanhlaylink.com/i/SCAqUi8R.jpg"
+                             alt="blog.jpg"
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-indigo-600/90 text-white text-[11px] font-bold shadow">
+                            Bài viết liên quan
+                        </span>
+                    </div>
+
+                    <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+                        <div class="space-y-2">
+                            <div class="flex items-center gap-2 text-xs text-slate-400">
+                                <span class="text-purple-400 font-semibold"><i class="fa-regular fa-clock mr-1"></i>Mẹo Hay</span>
+                                <span>•</span>
+                                <span>Tra cứu lịch mở thưởng</span>
+                            </div>
+                            <h3 class="text-lg font-bold text-white group-hover:text-indigo-300 transition-colors line-clamp-2">
+                                Dò Lại Kết Quả Xổ Số Miền Nam Các Ngày Trước Ngay Trên Thanh Lịch
+                            </h3>
+                            <p class="text-xs text-slate-300 line-clamp-3 leading-relaxed">
+                                Lỡ khung giờ quay trực tiếp 16h10? Bạn vẫn dễ dàng chọn lại ngày mở thưởng trên thanh lịch để dò lại tờ vé của những ngày trước thuận tiện.
+                            </p>
+                        </div>
+
+                        <div class="pt-3 border-t border-slate-800/80 flex items-center justify-between text-xs">
+                            <span class="text-slate-400 font-medium">Tác giả: <strong class="text-slate-200">xsktmnxosodaiphat</strong></span>
+                            <span class="text-indigo-400 font-semibold group-hover:translate-x-1 transition-transform inline-flex items-center gap-1">
+                                Đọc bài <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                            </span>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="border-t border-slate-800/80 bg-slate-950/80 py-8 text-slate-400 mt-12">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <p class="text-xs text-slate-500">&copy; 2026 xsktmnxosodaiphat. All rights reserved.</p>
+
+            <!-- Social Links -->
+            <div class="flex items-center space-x-3">
+                <a href="https://x.com/xsktmndaiphat" target="_blank" rel="noopener noreferrer" class="p-2.5 rounded-lg bg-slate-900 border border-slate-800 hover:border-indigo-500/50 hover:text-white transition" title="X">
+                    <i class="fa-brands fa-x-twitter text-base"></i>
+                </a>
+                <a href="https://www.pinterest.com/xsktmnxosodaiphat/" target="_blank" rel="noopener noreferrer" class="p-2.5 rounded-lg bg-slate-900 border border-slate-800 hover:border-indigo-500/50 hover:text-white transition" title="Pinterest">
+                    <i class="fa-brands fa-pinterest text-base"></i>
+                </a>
+                <a href="https://www.twitch.tv/xsktmnxosodaiphat" target="_blank" rel="noopener noreferrer" class="p-2.5 rounded-lg bg-slate-900 border border-slate-800 hover:border-indigo-500/50 hover:text-white transition" title="Twitch">
+                    <i class="fa-brands fa-twitch text-base"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Embedded Interactive JavaScript -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Mobile Menu Toggle
+            const mobileBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            if (mobileBtn && mobileMenu) {
+                mobileBtn.addEventListener('click', () => {
+                    mobileMenu.classList.toggle('hidden');
+                });
+            }
+
+            // Toast Notification Helper
+            function showToast(message, type = 'success') {
+                const container = document.getElementById('toast-container');
+                if (!container) return;
+
+                const toast = document.createElement('div');
+                toast.className = `pointer-events-auto px-4 py-3 rounded-xl shadow-2xl text-xs font-semibold flex items-center gap-2 border transition-all duration-300 transform translate-y-2 opacity-0 ${
+                    type === 'success'
+                        ? 'bg-slate-900 text-emerald-400 border-emerald-500/40'
+                        : 'bg-slate-900 text-indigo-400 border-indigo-500/40'
+                }`;
+
+                toast.innerHTML = `
+                    <i class="fa-solid ${type === 'success' ? 'fa-circle-check text-emerald-400' : 'fa-info-circle text-indigo-400'}"></i>
+                    <span>${message}</span>
+                `;
+
+                container.appendChild(toast);
+
+                setTimeout(() => {
+                    toast.classList.remove('translate-y-2', 'opacity-0');
+                }, 10);
+
+                setTimeout(() => {
+                    toast.classList.add('translate-y-2', 'opacity-0');
+                    setTimeout(() => toast.remove(), 300);
+                }, 3000);
+            }
+
+            // Interactive Like Button
+            const likeBtn = document.getElementById('like-btn');
+            const likeCountEl = document.getElementById('like-count');
+            let liked = false;
+            let count = 128;
+
+            if (likeBtn && likeCountEl) {
+                likeBtn.addEventListener('click', () => {
+                    if (!liked) {
+                        count++;
+                        liked = true;
+                        likeBtn.classList.add('text-pink-400', 'border-pink-500/50', 'bg-pink-500/10');
+                        likeBtn.querySelector('i').classList.replace('fa-regular', 'fa-solid');
+                        showToast('Cảm ơn bạn đã thích chia sẻ của xsktmnxosodaiphat!');
+                    } else {
+                        count--;
+                        liked = false;
+                        likeBtn.classList.remove('text-pink-400', 'border-pink-500/50', 'bg-pink-500/10');
+                        likeBtn.querySelector('i').classList.replace('fa-solid', 'fa-regular');
+                    }
+                    likeCountEl.textContent = count;
+                });
+            }
+
+            // Countdown to Daily 16:10
+            function updateCountdown() {
+                const now = new Date();
+                const target = new Date();
+                target.setHours(16, 10, 0, 0);
+
+                if (now >= target) {
+                    target.setDate(target.getDate() + 1);
+                }
+
+                const diff = target - now;
+                const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+                const mins = Math.floor((diff / 1000 / 60) % 60);
+                const secs = Math.floor((diff / 1000) % 60);
+
+                document.getElementById('cd-days').textContent = String(days).padStart(2, '0');
+                document.getElementById('cd-hours').textContent = String(hours).padStart(2, '0');
+                document.getElementById('cd-mins').textContent = String(mins).padStart(2, '0');
+                document.getElementById('cd-secs').textContent = String(secs).padStart(2, '0');
+            }
+
+            setInterval(updateCountdown, 1000);
+            updateCountdown();
+        });
+    </script>
+</body>
+</html>
+```[cite: 1]
